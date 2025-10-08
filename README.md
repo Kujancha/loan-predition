@@ -1,0 +1,3 @@
+# Nothing special about this project until the training took a bazillion second and i finally decided to bring in my GPU. Only pushed it cos it my first GPU CUDA project
+
+My gpu finally found some use after not using it for a year almost when i played God of War (feel free to reccomend me games btw im boreddd). There are two versions of this code, techincally one if you dont have a NVIDIA GPU. But two, one using the GPU and the other using the CPU, mind you the CPU version is veryyy slow to train. nothing else to ssee here lol
